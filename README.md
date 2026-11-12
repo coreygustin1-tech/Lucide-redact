@@ -1,2 +1,0 @@
-# Lucide-redact
-The original 
