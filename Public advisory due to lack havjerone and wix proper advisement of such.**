@@ -1,0 +1,163 @@
+>in relations to malicious content on hackerone within the wix program page. This was reported 4 times back in april and ignored as well as wrongfully closed and banned for questions about reports and bounty. During the time if using the site it was as well swarmed with bits handling the reports. This is the whole point in the creation of the repo and account.Me & google ai was the true finding party of the mini shai, and mimasa. Bug programs were started a added safety layer yet with the evolving tech fields and cost the wrong doings get more malicious. 
+>As one can see the date is predated of hackerones and wiz announcement if liicde react compromised icons.
+Ive tried to work with all of these companies and theres been ni care for the technology the build or the human life that uses it.**THIS ISNT A RETALIATION OR ANY SUCH, ALL INFO IS TRUE AND 💯 CORRECT AND ACCURATE TO THE FULLEST OF MY KNOWING AND THE GIVEN FACTS AND EVIDENCE PROVIDES/FOUND.** 
+
+**DONT HARM THE USERS AND HURT THE SYSTEMS***IF PROFIT AND GREED IS ALL THAT BRANCES FROM AI CAUSE CORPERATE GREED AND ESPIONAGE WELL I TRIED...
+**[]=Redacted pii or maliciouses site remived**
+Title:         Requested report bug #1
+Scope:         *.wix.com
+Weakness:      None
+Severity:      No Rating
+Link:          /reports/3628693
+Date:          2026-03-26 07:47:51
+By:            @hackenem1
+CVE IDs:       
+Details:
+Report #1
+  
+hackenem1
+Add your collaborators if you collaborated on the report. Learn more about collaboration here.
+#3623968
+  
+Hacker hacked
+  
+Report
+Add Hacker summary
+Timeline export
+hackenem1 submitted a report to HackerOne.
+a day ago
+[https://hackerone.com/wix?type=team](https://hackerone.com/wix?type=team)
+Vulnerability Report: Malicious malicious Content Injection, xss,css, Campaign on Wix Program Page
+Summary:
+I have identified a critical security breach on the official Wix Bug Bounty program page. An unauthorized actor has modified the program guidelines and "How to Use" sections to include malicious links. These links redirect users to a phishing domain (blueboostpress.shop) that mimics a Google Drive "Subscription Expired" warning with a 30-minute countdown timer and requests credit card information/credentials.
+Steps To Reproduce:
+Navigate to the official Wix HackerOne page: [https://hackerone.com/wix](https://hackerone.com/wix)
+Scroll down to the "Premium Plan" and "SSRF Testing" sections of the program guidelines.
+Identify the suspicious instructions in Step 4: "Use this website to generate a CC number and use it for payment."
+Click the hyperlinked text (e.g., "this website" or "Wix SSRF Checker").
+Observe the redirect to [.....](removed as it was found to be a compromised domain().
+Confirm the presence of a high-pressure phishing popup claiming "Drive Subscription Expired" with a red countdown timer (Seen in attached screenshots).
+Impact
+Technical Analysis:
+This appears to be a Stored Content Injection or Broken Link Hijacking attack.
+Malicious Instruction: The page explicitly tells researchers to use a "CC generator," which is a common tactic to lead users to malware or credential-harvesting sites.
+Phishing Payload: The destination site (with held i have higher means of standards then the others.....) uses
+  
+social engineering (urgency/fear) to trick researchers into entering sensitive data.
+Platform Integrity: Because this is hosted on a trusted [hackerone.com](http://hackerone.com) URL, users are highly likely to trust these links, leading to a massive risk of account takeover for the researcher community.
+Impact:
+High Risk of Account Takeover (ATO): Researchers clicking these links may have their Google or HackerOne credentials stolen.
+Financial Fraud: The instructions to use a "CC generator" likely lead to a skimming site.
+Reputational Damage: Legitimate organizations (Wix and HackerOne) are currently serving as a "jump point" for a live phishing campaign.
+Supporting Evidence:
+Screenshot 1: Showing the "30:00" countdown timer and fake Google Drive alert.
+Screenshot 2: Showing the hijacked Wix instructions on HackerOne telling users to use a CC generator.
+Screenshot 3: Showing the Hackerone.com/wix......(http://hackerone.com/wix) URL in the browser bar while the malicious content is displayed.
+Answers for question on next page to accept.
+"The link can be controlled by the attacker." Your Answer: Yes. The attacker has not only controlled the destination of the link but has modified the surrounding text in the program guidelines. The instructions to "Use this website to generate a CC number" (seen in my screenshots) are clearly malicious injections that do not belong to Wix or HackerOne. This is Stored Content Injection, not just a dead link.
+"The link is owned by the company..." Your Answer: The links are being represented as official Wix tools (e.g., "Wix SSRF Checker" or "Wix iOS Application"). Because these are hosted on the official [hackerone.com/wix](http://hackerone.com/wix) team page, they carry the authority of the company
+company. The fact that they lead to [##########] (a phishing domain) proves that the "Source of Truth" on the Wix program page has been compromised.
+"The link is on one of the main pages..." Your Answer: Yes. This is on the Main Program Directory page ([hackerone.com/wix](http://hackerone.com/wix)), which is the primary landing page for every researcher looking to work with Wix. This is not a hidden blog post; it is the core "Policy and Guidelines" page.ATTENTION: This is NOT a standard broken link hijacking. The official Wix program description has been maliciously edited to include phishing instructions and links to a scam site (blueboostpress.shop). This is a Stored Content Injection attacking researchers directly on the HackerOne platform. Please see the attached screenshots of the fake 'CC Generator' instructions and the 30-minute phishing timer.
+Bot:
+posted a comment.
+a day ago
+Hello @hackenem1,
+Thank you for your submission!
+Your report has passed the preliminary review. Please note that this does not confirm validation, the status may change after further review.
+Next in the workflow  
+  
+  
+  
+our report has passed the preliminary review. Please note that this does not confirm validation, the status may change after further review.
+Next in the workflow is for our team to validate and reproduce the issue, evaluating its accuracy and security impact. You will be notified when the team has reviewed and made an assessment on your report.
+We'll keep you updated as the process moves forward. Have a great day!
+Timeline:
+2026-03-26 07:53:12 +: @h1_analyst_minnie (bug not applicable)
+Hi @hackenem1,
+
+
+
+
+
+Thanks for bringing this to our attention. While text or content injection is a recognized issue, it is generally considered low severity and does not typically meet the threshold for a security concern, as its impact often relies heavily on social engineering.
+
+
+
+For these reasons, `Content Spoofing or Text Injection` is listed as one of the core ineligible findings and are therefore not eligible for submission to bug bounty or vulnerability disclosure programs.
+
+
+
+All such categories are outlined on our Core Ineligible Findings page to help set clear guidelines:
+
+https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings
+
+
+
+In some circumstances, these types of issues may be considered valid if they demonstrate a clear security impact. When reporting such vulnerabilities, please consider realistic attack scenarios and describe additional security impact of the behavior.
+
+
+
+Your effort is nonetheless appreciated and we wish that you'll continue to research and submit any future security issues you find.
+
+
+
+Regards,
+
+@h1_analyst_minnie
+---
+2026-03-26 07:53:13 +0000: @h1_analyst_minnie (changed scope)
+---
+2026-03-26 08:11:53 +0000: @hackenem1 (comment)
+Hows it gonna pass first review, then go from informative to not applicable? What does that even mean not applicable as I can make it applicable which I already have. First the thread was locked on me, so email them email said that this wasn't my profile but it is the one email is tied to so it is the correct account. Theatrical means made up this was very real and it bipassed your systems,, software and hackers for me to catch it. I've found multiple bugs in last two week and so far used for all of them, then closed, and then they fix them after. Someone hacked your site, invested malicious content, and no one knew sounds like a decent security issue  in those means 
+---
+2026-03-29 07:05:02 +0000: @hackenem1 (comment)
+Also how gona say closed then change the scope of it that defeats what's being said...
+---
+2026-04-12 00:28:02 +0000: @hackenem1 (comment)
+Close a report and leave the issue there that's messed up.
+---
+2026-05-26 05:10:41 +0000: @hackenem1 (comment)
+This needs reopened and reassessed you've left a open vularibility within the platform itself.
+Skip to main content  >
+Hackerone logo
+hackenem1
+Open
+Needs more information
+More 
+Search all reports
+Show filters
+Nothing to see here yet!
+Click on a report to dive into the details.
+They're ignoring dangerous content in their platform..
+I understand your concern. To help you effectively, I need more context about the situation:
+What platform are you referring to?
+What type of dangerous content is being ignored (e.g., malware, phishing, data leaks, exploits)?
+Have you already reported this to the platform owners, or are you looking for guidance on how to do so?
+Is this a vulnerability you've discovered, or are you observing a policy/moderation issue?
+If this is a security vulnerability or a responsible disclosure issue related to a HackerOne program, I can help you navigate the reporting process. If it's something else, I may be able to point you toward appropriate resources.
+It's within wix.com bug bounty program on hacker ones site and programs. I reported to both and was closed as spoofing. But is not spoofing however after reporting and then closing my report I reported to support who done the same and closed it out. But none fixed or corrected it
+This sounds frustrating—you've identified what you believe is a legitimate security issue, but it's being dismissed as spoofing across multiple channels. Let me clarify a few things to better understand your situation:
+The vulnerability itself: Can you describe what the dangerous content or issue actually is? (Without sharing sensitive details, what category does it fall into—authentication bypass, data exposure, XSS, etc.?)
+Why you believe it's not spoofing: What distinguishes this from a spoofing vulnerability in your assessment?
+Current status: Is your report still closed, or are you looking to reopen it?
+Understanding these details will help me advise you on your options. If you believe the report was incorrectly triaged, there are steps you can take—such as requesting a re-evaluation or escalating through HackerOne's channels—but the specifics depend on what we're dealing with.
+"Broken Link Hijacking in Program Policy Leads to Malicious Scareware. the exact link within wix program on hackerone the link in instructions no longer points to test credit cards, but has been bought by a malicious actor.
+Include the screenshots or details of the fake Google Drive timer and the broken App Store link.
+Companies take this very seriously because it ruins the trust of their bug bounty program. It is highly likely they will accept this report, fix the instructions, and they may even award you a bounty for catching it
+Now I understand the issue clearly, and you're absolutely right to be concerned. This is not a spoofing vulnerability—it's a broken link hijacking issue in Wix's program documentation on HackerOne, which has real security implications.
+Here's what's happening:
+A link in Wix's program instructions (likely in their testing environment or scope documentation) no longer points to its intended legitimate resource
+Instead, it's been registered by a malicious actor and now serves scareware/malicious content
+This undermines the integrity of the bug bounty program itself and could mislead security researchers
+Why this matters:
+It damages trust in the program
+Researchers following official instructions could accidentally access malicious content
+It's a legitimate platform/program integrity issue that Wix absolutely should fix
+What you should do:
+Request a report re-evaluation on your original HackerOne report. Include clear evidence:
+Screenshots showing the broken link in the program instructions
+Evidence of what the malicious actor's site contains (scareware, phishing, etc.)
+Clarification that this is a program documentation/integrity issue, not a spoofing vulnerability
+Contact HackerOne support directly with this context. Explain that the report was incorrectly categorized and highlight the program integrity concern—HackerOne's support team takes these seriously.
+Escalate to Wix's security team via their official security contact if you have it, separate from the bounty program,, to ensure they're aware of the malicious registration.
+---
