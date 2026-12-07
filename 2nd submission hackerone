@@ -1,0 +1,114 @@
+
+Subject: URGENT: Malicious Content Injection on HackerOne Platform Infrastructure - Report #3623968
+Body:
+Hello HackerOne Security Team,
+I am reporting a critical security incident affecting HackerOne's platform infrastructure. This is not a bounty dispute – it is evidence of live malicious content being served from your domain.
+Incident Summary:
+On [DATE], I discovered malicious links embedded in the official Wix program guidelines on hackerone.com/wix. These links redirected to a phishing domain (.....) that displayed:
+A fake Google Drive "Subscription Expired" warning
+A 30-minute countdown timer
+Requests for credit card information and credentials
+Instructions within the program guidelines telling researchers to use a "CC generator"
+Proof of Exploitation:
+I clicked on these links and captured evidence:
+Screenshots showing the phishing popup with countdown timer
+Screenshots showing the malicious instructions embedded in the Wix program page
+My phone auto-screenshotted during interaction, indicating active malicious content
+Evidence This Was Real:
+After I filed report #3623968, the malicious links were removed from the platform. The fact that they disappeared proves this was not a false report – it was a genuine compromise that required remediation.
+The Problem:
+Report #3623968 was closed as "Informative" (ineligible) rather than escalated as a platform security incident. This misclassification:
+Prevented proper investigation
+Left the issue partially unresolved (malicious links replaced with ads instead of proper remediation)
+Blocked my ability to request escalation (I'm unable to request mediation due to signal restrictions)
+What Happened:
+I reported malicious content on HackerOne infrastructure
+The content was verified as real (it disappeared after my report)
+Instead of treating this as a platform incident, it was labeled as an ineligible "content spoofing" report
+I was blocked from escalating due to comment restrictions and signal requirements
+Request:
+I am requesting that:
+This be properly investigated as a platform security incident
+The remediation be completed (not just link removal or ad replacement)
+I receive appropriate recognition and compensation for discovering and reporting a vulnerability on HackerOne's own infrastructure
+Supporting Evidence:
+Report #3623968
+Screenshots (attached)
+Support tickets: #646236, #646234
+Thank you for taking this seriously.
+
+HackerOne Account: hackenem1
+
+
+Hi Corey Gustin,
+
+
+
+We’ve marked your ticket 646234 as resolved.
+
+
+
+If this was a feature request, we’ve soft-closed it for now. That means we’re tracking it internally and will follow up with an update as soon as we have more information.
+
+
+
+If your issue isn’t fully resolved, just reply to this email and the ticket will automatically reopen — no need to start a new one. Otherwise, we’ll go ahead and fully close the ticket after 72 hours.
+
+
+Well I messed up when first used the site and you gave me a - freaking number I've reported your inside bug that you've not fully corrected yet just the malicious links behind it. Then you go and lock up the thread and tell me I got do this but can't cause you did that. I mean a newbie finds a bug on the bug finders website but just informative. 
+
+On Wed, Mar 25, 2026, 5:14 PM H1 Support <support@hackerone.com> wrote:
+Hi Corey,
+
+Thanks for reaching out about your report. Hacker Mediation must be requested directly from the report itself. Requests submitted through the Support Portal cannot be processed and the ticket will be closed.
+
+
+Mediation may be requested only after you have commented on the report and have not received a response. Please note that hackers with negative signal are not eligible to request mediation at this time.
+
+
+You may request Hacker Mediation if any of the following apply:
+
+The program is unresponsive (7+ business days)
+
+H1 Triage is unresponsive (7+ business days)
+
+You disagree with the report closure status (2+ days after closure)
+
+You disagree with the report severity (2+ days after adjustment)
+
+You believe the program is not following Best Practices in handling your report
+
+When submitting a mediation request, include as much detail as possible to describe your concern. More guidance on Hacker Mediation here.
+
+
+If you are seeking an update on a mediation request you have already submitted, please comment on your existing mediation thread. 
+
+
+Thank you,
+
+
+H1 Support
+
+
+On Wed, 25 Mar at 2:14 PM , <com> wrote:
+A few days ago I found a bug with in the programs bug bounties page and details. Upon trying read the directions and being a trusted site I clicked on the blue injected hyperlinks embedded within the content.it brought up. A malicious web site all four tags did. One was a maleware to erase your contents and copy them.The others dead links with crawlers pulling info soon as entering, the last was a mock page to create a profile for wix. I filed my report and past first phase. Then was asked for some details so gave them, all a sudden it gets marked informative. Now a news broadcast, podcast, sesame Street that's informative but a deeply implanted component deep with in the hacker1 own website through wix. After the informative mark I got check and all the malicious bugs were removed except one. However they was replaced with adds for a phone app. Well about the same time the thread all sudden gets marked no reply unless your 3+ which I'm -5 as for a accidental report getting docked for. Then to add with in the text in the instructions it's embedded to advise commiting fraudulant acts and by leaving it create a accomplis. But I was kicked out of my wallet and blocked for about 2 hours so it is a security risk not a ridiculous informative. I ask this be corrected and properly compensated as taking reports, saying they're nothing, and fixing them is decoetive.
+
+646234:2673231
+
+
+Sincerely,
+
+HackerOne Support
+
+https://support.hackerone.com/helpdesk/tickets/646234
+
+Are you satisfied with our customer support experience?
+
+Completely dissatisfied
+Mostly dissatisfied
+Neutral
+Mostly satisfied
+Completely satisfied
+
+646234:2673231
+
