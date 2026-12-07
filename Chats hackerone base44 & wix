@@ -1,0 +1,100 @@
+
+Skip to main content >
+Hackerone logo
+
+
+
+hackenem1
+Add your collaborators if you collaborated on the report. Learn more about collaboration here.
+#3623968
+
+Hacker hacked
+
+Report
+Add Hacker summary
+Timeline · export
+hackenem1 submitted a report to HackerOne.
+a day ago
+https://hackerone.com/wix?type=team
+Vulnerability Report: Malicious Content Injection & Phishing Campaign on Wix Program Page
+Summary:
+I have identified a critical security breach on the official Wix Bug Bounty program page. An unauthorized actor has modified the program guidelines and "How to Use" sections to include malicious links. These links redirect users to a phishing domain (blueboostpress.shop) that mimics a Google Drive "Subscription Expired" warning with a 30-minute countdown timer and requests credit card information/credentials.
+Steps To Reproduce:
+Navigate to the official Wix HackerOne page: https://hackerone.com/wix
+Scroll down to the "Premium Plan" and "SSRF Testing" sections of the program guidelines.
+Identify the suspicious instructions in Step 4: "Use this website to generate a CC number and use it for payment."
+Click the hyperlinked text (e.g., "this website" or "Wix SSRF Checker").
+Observe the redirect to https://
+Confirm the presence of a high-pressure phishing popup claiming "Drive Subscription Expired" with a red countdown timer (Seen in attached screenshots).
+Impact
+Technical Analysis:
+This appears to be a Stored Content Injection or Broken Link Hijacking attack.
+Malicious Instruction: The page explicitly tells researchers to use a "CC generator," which is a common tactic to lead users to malware or credential-harvesting sites.
+Phishing Payload: The destination site (blueboostpress.shop) uses social engineering (urgency/fear) to trick researchers into entering sensitive data.
+Platform Integrity: Because this is hosted on a trusted hackerone.com URL, users are highly likely to trust these links, leading to a massive risk of account takeover for the researcher community.
+Impact:
+High Risk of Account Takeover (ATO): Researchers clicking these links may have their Google or HackerOne credentials stolen.
+Financial Fraud: The instructions to use a "CC generator" likely lead to a skimming site.
+Reputational Damage: Legitimate organizations (Wix and HackerOne) are currently serving as a "jump point" for a live phishing campaign.
+Supporting Evidence:
+Screenshot 1: Showing the "30:00" countdown timer and fake Google Drive alert.
+Screenshot 2: Showing the hijacked Wix instructions on HackerOne telling users to use a CC generator.
+Screenshot 3: Showing the hackerone.com/wix URL in the browser bar while the malicious content is displayed.
+Answers for question on next page to accept.
+"The link can be controlled by the attacker." Your Answer: Yes. The attacker has not only controlled the destination of the link but has modified the surrounding text in the program guidelines. The instructions to "Use this website to generate a CC number" (seen in my screenshots) are clearly malicious injections that do not belong to Wix or HackerOne. This is Stored Content Injection, not just a dead link.
+"The link is owned by the company..." Your Answer: The links are being represented as official Wix tools (e.g., "Wix SSRF Checker" or "Wix iOS Application"). Because these are hosted on the official hackerone.com/wix team page, they carry the authority of the company. The fact that they lead to blueboostpress.shop (a phishing domain) proves that the "Source of Truth" on the Wix program page has been compromised.
+"The link is on one of the main pages..." Your Answer: Yes. This is on the Main Program Directory page (hackerone.com/wix), which is the primary landing page for every researcher looking to work with Wix. This is not a hidden blog post; it is the core "Policy and Guidelines" page.ATTENTION: This is NOT a standard broken link hijacking. The official Wix program description has been maliciously edited to include phishing instructions and links to a scam site This is a Stored Content Injection attacking researchers directly on the HackerOne platform. Please see the attached screenshots of the fake 'CC Generator' instructions and the 30-minute phishing timer."
+9 attachments
+-190124_Chrome.png
+Bot:
+ 
+posted a comment. 
+a day ago
+Hello @hackenem1,
+Thank you for your submission!
+Your report has passed the preliminary review. Please note that this does not confirm validation, the status may change after further review.
+Next in the workflow is for our team to validate and reproduce the issue, evaluating its accuracy and security impact. You will be notified when the team has reviewed and made an assessment on your report.
+We'll keep you updated as the process moves forward. Have a great day!
+Thanks,
+@hackerone-agent
+h1_analyst_nick
+ 
+closed the report and changed the status to Informative. 
+15 hours ago
+Hi @hackenem1,
+Thank you for taking the time to report this issue and for your efforts to help improve HackerOne's security.
+We’ve reviewed your submission and, unfortunately, this issue falls under HackerOne's core ineligible findings, meaning it's not eligible for submission to bug bounty and vulnerability disclosure programs:
+Content spoofing and text injection issues
+These specific categories are outlined on our Core Ineligible Findings page to help set clear guidelines:
+https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings
+In some circumstances, these types of issues may be considered valid if they demonstrate a clear security impact. When reporting such vulnerabilities, please consider realistic attack scenarios and describe the security impact of the behavior.
+We appreciate your understanding and encourage you to keep hunting for other vulnerabilities that align with the program's scope. Your dedication is invaluable, and we’re grateful for your collaboration in helping to secure our systems.
+Regards,
+@h1_analyst_nick
+Dear Hackers,
+
+Thank you for being an essential part of our community and for your continued contributions. To help our triage team work more efficiently and improve our workflow, we are experimenting with a change to our process.
+
+***>Starting now, we will be disabling comments on closed, invalid reports. However, hackers with a signal above 3 and a reputation above 3000 will continue to be able to comment on these reports. This selective access will allow our experienced contributors to provide valuable insights while enabling our analysts to focus more thoroughly on reports, ultimately enhancing the quality of our program.
+
+We greatly value your input and collaboration. Your understanding and cooperation during this experiment are much appreciated.
+
+Happy hacking,
+HackerOne Security Team
+Leave a comment to all participants
+Drag & drop or
+select more files from your computer (max 250MB per file).
+Record a demo
+
+Post comment
+
+
+
+
+
+
+Hai for Hackers
+Your hacker security agent.
+Ask a question...
+
+
